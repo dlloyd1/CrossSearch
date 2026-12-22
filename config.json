@@ -1,0 +1,12 @@
+{
+  "region": "GB",
+  "max_pages": 50,
+  "db_path": "titles.db",
+  "providers": [
+    {"id": 8,    "name": "Netflix",            "types": "flatrate"},
+    {"id": 337,  "name": "Disney Plus",        "types": "flatrate"},
+    {"id": 1899, "name": "HBO Max",            "types": "flatrate"},
+    {"id": 9,    "name": "Amazon Prime Video", "types": "flatrate"},
+    {"id": 38,   "name": "BBC iPlayer",        "types": "free|ads"}
+  ]
+}
